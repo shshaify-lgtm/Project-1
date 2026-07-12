@@ -59,7 +59,7 @@ header{
 #row {
     flex:1;
     padding:20px;
-    border:2px solid black;
+    background: rgb(220, 180, 255);
 }
 
 #row img {
@@ -77,7 +77,12 @@ header{
 #row2 {
     flex:1;
     padding:20px;
-    border:2px solid black;
+    background: rgb(220, 180, 255);
+}
+#row2 img {
+    width:100%;
+    height:auto;
+    margin-bottom:15px;
 }
 
 
@@ -95,7 +100,7 @@ main h2{
 }
 
 #description{
-    border:2px solid #000;
+    background: rgb(220, 180, 255);
     padding:20px;
     min-height:150px;
     margin-bottom:30px;
@@ -103,9 +108,9 @@ main h2{
 
 
 footer{
-    border:2px solid #000;
+    background: rgb(102, 78, 255);
     padding:20px;
-    margin-top:20px;
+    padding-top:20px;
 }
 
 footer img{
